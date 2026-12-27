@@ -8,7 +8,7 @@ from pathlib import Path
 
 from .config import Config
 from .data import generate_synthetic_ratings, load_ratings
-from .train import recommend, train_and_save
+from .train import recommend, train_and_save 
 
 
 def build_parser() -> argparse.ArgumentParser:

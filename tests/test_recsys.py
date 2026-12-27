@@ -8,7 +8,7 @@ import pytest
 from recsys.cli import main
 from recsys.config import Config
 from recsys.data import generate_synthetic_ratings, split_ratings
-from recsys.evaluate import ranking_metrics, rating_errors
+from recsys.evaluate import  ranking_metrics, rating_errors
 from recsys.models import ALS, ItemKNN, Popularity
 from recsys.train import recommend, train_and_save
 

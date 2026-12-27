@@ -5,7 +5,7 @@ The matrices are dense, which suits demo- to medium-sized catalogues.
 """
 
 import numpy as np
-import pandas as pd
+import pandas as pd 
 
 
 def _dense(train: pd.DataFrame, n_users: int, n_items: int):

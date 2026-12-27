@@ -1,7 +1,7 @@
 """Rating-prediction errors and top-k ranking metrics."""
 
 import numpy as np
-import pandas as pd 
+import pandas as pd  
 
 
 def rating_errors(scores: np.ndarray, test: pd.DataFrame) -> dict:

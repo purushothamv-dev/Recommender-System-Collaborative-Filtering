@@ -6,7 +6,7 @@ import pandas as pd
 
 def rating_errors(scores: np.ndarray, test: pd.DataFrame) -> dict:
     pred = np.clip(scores[test["user_id"].to_numpy(), test["item_id"].to_numpy()], 1, 5)
-    err = pred - test["rating"].to_numpy()
+    err = pred - test["rating"].to_numpy() 
     return {
         "rmse": round(float(np.sqrt(np.mean(err ** 2))), 4),
         "mae": round(float(np.mean(np.abs(err))), 4),

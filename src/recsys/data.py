@@ -3,7 +3,7 @@
 from pathlib import Path
 
 import numpy as np
-import pandas as pd
+import pandas as pd 
 
 REQUIRED_COLUMNS = ("user_id", "item_id", "rating")
 

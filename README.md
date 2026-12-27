@@ -11,7 +11,7 @@ A collaborative-filtering recommender that compares three approaches on user–i
 - **Dependencies**: NumPy, pandas and joblib only.
 - **Quality**: pytest suite, GitHub Actions CI, and a Dockerfile.
 
-## Quick start
+## Quick start 
 
 ```bash
 python -m venv .venv
